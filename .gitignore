@@ -1,0 +1,17 @@
+# Maven / Spring Boot
+backend/target/
+target/
+.idea/
+*.iml
+
+# Node / React / Vite
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
